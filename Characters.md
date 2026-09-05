@@ -1,34 +1,34 @@
 # Drivers
 ## Silver
-| ID | Internal Name | Display Name | Special Skill | Notes
-|---------------|---------------|---------------|---------------|---------------|
-| | | Baby Mario | Boomerang Flower | |
-| | | Baby Peach | Bubble | |
-| | | Baby Daisy | Bubble | |
-| | | Baby Rosalina | Bubble | |
-| | | Baby Luigi | Boomerang Flower | |
-| | | Koopa Troopa | Triple Green Shells | |
-| | | Shy Guy | Double Bob-ombs | |
-| | | Dry Bones | Triple Green Shells | |
-| | | Iggy | Triple Green Shells | |
-| | | Larry | Boomerang Flower | |
-| | | Lemmy | Bubble | |
-| | | Ludwig | Dash Ring | |
-| | | Morton | Giant Banana | |
-| | | Roy | Double Bomb-ombs | |
-| | | Wendy | Heart | |
+| ID | Internal Name | Display Name | Special Skill | Primary Tour / Location | Notes
+|---------------|---------------|---------------|---------------|---------------|---------------|
+| | | Baby Mario | Boomerang Flower | | |
+| | | Baby Peach | Bubble | | |
+| | | Baby Daisy | Bubble | | |
+| | | Baby Rosalina | Bubble | | | 
+| | | Baby Luigi | Boomerang Flower | | |
+| | | Koopa Troopa | Triple Green Shells | | |
+| | | Shy Guy | Double Bob-ombs | | |
+| | | Dry Bones | Triple Green Shells | | |
+| | | Iggy | Triple Green Shells | | |
+| | | Larry | Boomerang Flower | | |
+| | | Lemmy | Bubble | | |
+| | | Ludwig | Dash Ring | | |
+| | | Morton | Giant Banana | | |
+| | | Roy | Double Bomb-ombs | | |
+| | | Wendy | Heart | | |
 
 ## Gold
-| ID | Internal Name | Display Name | Special Skill | Notes
-|---------------|---------------|---------------|---------------|---------------|
-| | | Mario | Fire Flower | |
-| | | Peach | Heart | |
-| | | Yoshi | Yoshi's Egg | |
-| | | Daisy | Heart | |
-| | | Toad | Triple Mushrooms | |
-| | | Toadette | Triple Mushrooms | |
-| | | Rosalina | Dash Ring | |
-| | | Luigi | Fire Flower | |
+| ID | Internal Name | Display Name | Special Skill | Primary Tour / Location | Notes
+|---------------|---------------|---------------|---------------|---------------|---------------|
+| | | Mario | Fire Flower | | | 
+| | | Peach | Heart | | |
+| | | Yoshi | Yoshi's Egg | | |
+| | | Daisy | Heart | | | 
+| | | Toad | Triple Mushrooms | | |
+| | | Toadette | Triple Mushrooms | | |
+| | | Rosalina | Dash Ring | | |
+| | | Luigi | Fire Flower | | | 
 
 # Skill Powers Boosts
 ## Silver
