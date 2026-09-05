@@ -1,3 +1,4 @@
+# Version 4.0
 | Error Code | Description (In Game) | Notes
 |---------------|---------------|---------------|
 | 805-1300 | A communication error occurred. | Unable to contact Nintendo's Servers upon completing a race. | 
@@ -9,6 +10,3 @@
 | 805-3619 | A communication error occurred. | Unable to contact Nintendo's Servers upon launch. |
 | 819-0007 | | | 
 | 819-0203 | A communication error occurred. | Unable to contact Nintendo's Servers upon searching for a multiplayer race. | 
-
-
-# Explanation
