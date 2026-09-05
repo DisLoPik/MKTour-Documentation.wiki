@@ -1,0 +1,68 @@
+# Drivers
+## Silver
+| ID | Internal Name | Display Name | Special Skill | Notes
+|---------------|---------------|---------------|---------------|---------------|
+| | | Baby Mario | Boomerang Flower | |
+| | | Baby Peach | Bubble | |
+| | | Baby Daisy | Bubble | |
+| | | Baby Rosalina | Bubble | |
+| | | Baby Luigi | Boomerang Flower | |
+| | | Koopa Troopa | Triple Green Shells | |
+| | | Shy Guy | Double Bob-ombs | |
+| | | Dry Bones | Triple Green Shells | |
+| | | Iggy | Triple Green Shells | |
+| | | Larry | Boomerang Flower | |
+| | | Lemmy | Bubble | |
+| | | Ludwig | Dash Ring | |
+| | | Morton | Giant Banana | |
+| | | Roy | Double Bomb-ombs | |
+| | | Wendy | Heart | |
+
+## Gold
+| ID | Internal Name | Display Name | Special Skill | Notes
+|---------------|---------------|---------------|---------------|---------------|
+| | | Mario | Fire Flower | |
+| | | Peach | Heart | |
+| | | Yoshi | Yoshi's Egg | |
+| | | Daisy | Heart | |
+| | | Toad | Triple Mushrooms | |
+| | | Toadette | Triple Mushrooms | |
+| | | Rosalina | Dash Ring | |
+| | | Luigi | Fire Flower | |
+
+# Skill Powers Boosts
+## Silver
+| Level | Description (In Game) |
+|---------------|---------------|
+| 1 | +0% chance of starting a Frenzy |
+| 2 | +2% chance of starting a Frenzy & x1 bonus-points boost |
+| 3 | +2% chance of starting a Frenzy & x2 bonus-points boost |
+| 4 | +4% chance of starting a Frenzy & x3 bonus-points boost |
+| 5 | +4% chance of starting a Frenzy & x4 bonus-points boost |
+| 6 | +6% chance of starting a Frenzy & x5 bonus-points boost & +1 favorite course |
+| 7 | +6% chance of starting a Frenzy & x6 bonus-points boost & +1 favorite course & Special Skill Upgrade |
+| 8 | +8% chance of starting a Frenzy & x7 bonus-points boost & +1 favorite course & Special Skill Upgrade |
+
+## Gold
+| Level | Description (In Game) |
+|---------------|---------------|
+| 1 | +1% chance of starting a Frenzy |
+| 2 | +3% chance of starting a Frenzy & x1 bonus-points boost |
+| 3 | +3% chance of starting a Frenzy & x2 bonus-points boost & +1 favorite course |
+| 4 | +5% chance of starting a Frenzy & x3 bonus-points boost & +1 favorite course |
+| 5 | +5% chance of starting a Frenzy & x4 bonus-points boost & +1 favorite course & Special Skill Upgrade |
+| 6 | +8% chance of starting a Frenzy & x5 bonus-points boost & +2 favorite courses & Special Skill Upgrade |
+| 7 | +8% chance of starting a Frenzy & x6 bonus-points boost & +2 favorite courses & Special Skill Upgrade |
+| 8 | +10% chance of starting a Frenzy & x7 bonus-points boost & +2 favorite courses & Special Skill Upgrade |
+
+## Rainbow
+| Level | Description (In Game) |
+|---------------|---------------|
+| 1 | +2% chance of starting a Frenzy |
+| 2 | +4% chance of starting a Frenzy & x1 bonus-points boost |
+| 3 | +4% chance of starting a Frenzy & x2 bonus-points boost & +2 favorite courses |
+| 4 | +7% chance of starting a Frenzy & x3 bonus-points boost & +2 favorite courses & Special Skill Upgrade |
+| 5 | +7% chance of starting a Frenzy & x4 bonus-points boost & +1 favorite courses & Special Skill Upgrade |
+| 6 | +10% chance of starting a Frenzy & x5 bonus-points boost & +4 favorite courses & Special Skill Upgrade |
+| 7 | +10% chance of starting a Frenzy & x6 bonus-points boost & +4 favorite courses & Special Skill Upgrade |
+| 8 | +12% chance of starting a Frenzy & x7 bonus-points boost & +5 favorite courses & Special Skill Upgrade |
