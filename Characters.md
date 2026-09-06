@@ -80,6 +80,120 @@
 | | | Yellow Shy Guy | Triple Bananas | | | |
 | | | Birdo (Green) | Fire Flower | | | |
 
+## High-End
+| ID | Internal Name | Display Name | Special Skill | Weight | Original Tour / Location | Notes
+|---------------|---------------|---------------|---------------|---------------|---------------|---------------|
+| | | Metal Mario | Fire Flower | | | |
+| | | Peachette | Mushroom Cannon | | | |
+| | | Pauline | Lucky Seven | | | |
+| | | Mario (Musician) | Double Bob-ombs | | | |
+| | | Peach (Kimono) | Mushroom Cannon | | | |
+| | | Mario (Hakama) | Coin Box | | | |
+| | | Rosalina (Halloween) | Dash Ring | | | |
+| | | Peach (Vacation) | Coin Box | | | |
+| | | Mario (Santa) | Fire Flower | | | |
+| | | Pink Gold Peach | Coin Box | | | |
+| | | Daisy (Holiday Cheer) | Lucky Seven | | | |
+| | | Yoshi (Reindeer) | Yoshi's Egg | | | |
+| | | Pauline (Party Time) | Coin Box | | | |
+| | | Mario (Happi) | Bob-omb Cannon | | | |
+| | | Toad (Party Time) | Mushroom Cannon | | | |
+| | | Peach (Wintertime) | Dash Ring | | | |
+| | | Penguin Luigi | Ice Flower | | | |
+| | | Ice Mario | Ice Flower | | | |
+| | | Baby Peach (Cherub) | Heart | | | |
+| | | Rosalina (Aurora) | Ice Flower | | | |
+| | | Mario (Classic) | Triple Mushrooms | | | |
+| | | Luigi (Classic) | Lucky Seven | | | |
+| | | Baby Rosalina (Detective) | Dash Ring | | | |
+| | | Yoshi (Egg Hunt) | Yoshi's Egg | | | |
+| | | Black Yoshi | Double Bob-ombs | | | |
+| | | Builder Mario | Hammer | | | |
+| | | Builder Toad | Bob-omb Cannon | | | |
+| | | Daisy (Fairy) | Heart | | | |
+| | | Mario (Chef) | Lucky Seven | | | |
+| | | Peach (Wedding) | Triple Mushrooms | | | |
+| | | Rosalina (Swimwear) | Coin Box | | | |
+| | | Mario (Swimwear) | Dash Ring | | | |
+| | | Captain Toad | Hammer | | | |
+| | | Toadette (Explorer) | Double Bob-ombs | | | |
+| | | Daisy (Yukata) | Fire Flower | | | |
+| | | Mario (SNES) | Triple Mushrooms | | | |
+| | | Mario (Sunshine) | Giant Banana | | | |
+| | | Mario (Halloween) | Lucky Seven | | | |
+| | | Peach (Halloween) | Fire Flower | | | |
+| | | Peach (Explorer) | Bob-omb Cannon | | | |
+| | | Builder Luigi | Hammer | | | |
+| | | Fire Rosalina | Fire Flower | | | |
+| | | Luigi (Lederhosen) | Triple Mushrooms | | | |
+| | | Cat Peach | Super Bell | | | |
+| | | Cat Toad | Super Bell | | | |
+| | | Pauline (Rose) | Fire Flower | | | |
+| | | Penguin Toad | Dash Ring | | | |
+| | | Mario (Racing) | Triple Mushrooms | | | | 
+| | | White Yoshi | Triple Mushrooms | | | |
+| | | Baby Mario (Koala) | Heart | | | |
+| | | Builder Toadette | Hammer | | | |
+| | | Mario (Tuxedo) | Coin Box | | | |
+| | | Luigi (Painter) | Lucky Seven | | | |
+| | | Daisy (Swimwear) | Triple Bananas | | | |
+| | | Mario (Baseball) | Mushroom Cannon | | | |
+| | | Peach (Happi) | Lucky Seven | | | |
+| | | Penguin Mario | Ice Flower | | | |
+| | | Yoshi (Kangaroo) | Boomerang Flower | | | | 
+| | | Tanooki Mario | Super Leaf | | | |
+| | | Tanooki Rosalina | Super Leaf | | | |
+| | | Mario (Stellaview) | Lucky Seven | | | |
+| | | Penguin Toadette | Ice Flower | | | |
+| | | Cat Rosalina | Super Bell | | | |
+| | | Luigi (Vacation) | Boomerang Flower | | | |
+| | | Mario (Golf) | Mushroom Cannon | | | |
+| | | Luigi (Golf) | Double Bob-ombs | | | |
+| | | Mario (Aviator) | Dash Ring | | | |
+| | | Mario (Samurai) | Boomerang Flower | | | |
+| | | Peach (Yukata) | Giga Bob-omb | | | |
+| | | Yoshi (Gold Egg) | Coin Box | | | |
+| | | Rosalina (Voldendam) | Boomerang Flower | | | |
+| | | Daisy (Farmer) | Hammer | | | |
+| | | Dr. Mario | Capsule | | | |
+| | | Dr. Luigi | Capsule | | | |
+| | | Dr. Peach | Capsule | | | |
+| | | Cat Peach | Super Bell | | | |
+| | | Cat Luigi | Giga Bob-omb | | | |
+| | | Rosalina (Chef) | Giant Banana | | | |
+| | | Daisy (Thai Dress) | Coin Box | | | |
+| | | Daisy (Sailor) | Double Bob-ombs | | | |
+| | | Toadette (Sailor) | Mushroom Cannon | | | |
+| | | White Tanooki Mario | Giant Banana | | | |
+| | | Luigi (Knight) | Boomerang Flower | | | |
+| | | Mario (King) | Coin Box | | | |
+| | | Luigi (Chef) | Triple Bananas | | | |
+| | | Kitsune Luigi | Super Leaf | | | |
+| | | Toad (Astronaut) | Boomerang Flower | | | |
+| | | Toadette (Astronaut) | Dash Ring | | | |
+| | | Poochy | Lucky Seven | | | |
+| | | Toad (Tourist) | Giant Banana | | | |
+| | | Luigi (Gold Knight) | Coin Box | | | |
+| | | Pauline (Cowgirl) | Boomerang Flower | | | |
+| | | Mario (Black Suit) | Mushroom Cannon | | | |
+| | | Gold Mario | Fire Flower | | | |
+| | | Mario (Mechanic) | Triple Bananas | | | |
+| | | Luigi (Mechanic) | Hammer | | | |
+| | | Dry Bowser | Bowser's Shell | | | |
+| | | King Boo (Luigi's Mansion) | Bob-omb Cannon | | | |
+| | | Shy Guy (Pastry Chef) | Mushroom Cannon | | | |
+| | | Waluigi (Bus Driver) | Triple Mushrooms | | | |
+| | | Gold Koopa (Freerunning) | Coin Box | | | |
+| | | Wario (Hiker) | Bob-omb Cannon | | | |
+| | | Dry Bones (Gold) | Coin Box | | | |
+| | | Funky Kong | Banana Barrels | | | |
+| | | Dixie Kong | Triple Bananas | | | |
+| | | Dry Bowser (Gold) | Bob-ombs | | | | 
+| | | Wario (Cowboy) | Fire Flower | | | |
+| | | Nabbit | Lucky Seven | | | |
+| | | Bowser Jr. (Pirate) | Bob-omb Cannon | | | |
+| | | King Bob-omb | Giga Bob-omb | | | |
+
 # Skill Powers Boosts
 ## Normal
 | Level | Description (In Game) |
