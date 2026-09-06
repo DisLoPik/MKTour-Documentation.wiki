@@ -5,80 +5,80 @@
 - [Please see the Sources page for more info.](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/741522f6ccf2f4073a32b29f041b7697257470fd/Characters/2-SOURCES)
 
 ## Normal
-| ID | Internal Name | Display Name | Special Skill | Original Tour / Location | Notes
-|---------------|---------------|---------------|---------------|---------------|---------------|
-| | | Baby Mario | Boomerang Flower | | |
-| | | Baby Peach | Bubble | | |
-| | | Baby Daisy | Bubble | | |
-| | | Baby Rosalina | Bubble | | | 
-| | | Baby Luigi | Boomerang Flower | | |
-| | | Koopa Troopa | Triple Green Shells | | |
-| | | Shy Guy | Double Bob-ombs | | |
-| | | Dry Bones | Triple Green Shells | | |
-| | | Iggy | Triple Green Shells | | |
-| | | Larry | Boomerang Flower | | |
-| | | Lemmy | Bubble | | |
-| | | Ludwig | Dash Ring | | |
-| | | Morton | Giant Banana | | |
-| | | Roy | Double Bomb-ombs | | |
-| | | Wendy | Heart | | |
+| ID | Internal Name | Display Name | Special Skill | Weight | Original Tour / Location | Notes
+|---------------|---------------|---------------|---------------|---------------|---------------|---------------|
+| | | Baby Mario | Boomerang Flower | | | |
+| | | Baby Peach | Bubble | | | |
+| | | Baby Daisy | Bubble | | | |
+| | | Baby Rosalina | Bubble | | | | 
+| | | Baby Luigi | Boomerang Flower | | | |
+| | | Koopa Troopa | Triple Green Shells | | | |
+| | | Shy Guy | Double Bob-ombs | | | |
+| | | Dry Bones | Triple Green Shells | | | |
+| | | Iggy | Triple Green Shells | | | |
+| | | Larry | Boomerang Flower | | | | 
+| | | Lemmy | Bubble | | | |
+| | | Ludwig | Dash Ring | | | |
+| | | Morton | Giant Banana | | | |
+| | | Roy | Double Bomb-ombs | | | |
+| | | Wendy | Heart | | | |
 
 ## Super
-| ID | Internal Name | Display Name | Special Skill | Original Tour / Location | Notes
-|---------------|---------------|---------------|---------------|---------------|---------------|
-| 5 | Mario | [Mario](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/fe16f76a0266de8a280e056e4ac06a5717a7d8ce/Characters/Mario) | Fire Flower | New York Tour | | 
-| | | Peach | Heart | | |
-| | | Yoshi | Yoshi's Egg | | |
-| | | Daisy | Heart | | | 
-| | | Toad | Triple Mushrooms | | |
-| | | Toadette | Triple Mushrooms | | |
-| | | Rosalina | Dash Ring | | |
-| | | Luigi | Fire Flower | | |
-| | | Toad (Pit Crew) | Boomerang Flower | | |
-| | | Red Yoshi | Yoshi's Egg | | |
-| | | Blue Yoshi | Dash Ring | | |
-| | | Pink Yoshi | Heart | | |
-| | | Yellow Toad (Pit Crew) | Giant Banana | | |
-| | | Light-blue Toad (Pit Crew) | Ice Flower | | |
-| | | Red Toad (Pit Crew) | Fire Flower | | |
-| | | Orange Yoshi | Yoshi's Egg | | |
-| | | Green Toad (Pit Crew) | Triple Green Shells | | |
-| | | Pink Toad (Pit Crew) | Heart | | |
-| | | Light-blue Yoshi | Yoshi's Egg | | |
-| | | Yellow Yoshi | Yoshi's Egg | | |
-| | | Purple Toad | Giga Bob-omb | | |
-| | | Bowser | Bowser's Shell | | |
-| | | Donkey Kong | Giant Banana | | |
-| | | Diddy Kong | Banana Barrels | | |
-| | | Lakitu | Triple Green Shells | | |
-| | | Bowser Jr. | Bowser's Shell | | |
-| | | Wario | Double Bob-ombs | | |
-| | | Waluigi | Double Bob-ombs | | |
-| | | King Boo | Lucky Seven | | |
-| | | Black Shy Guy | Bomb-omb Cannon | | |
-| | | Red Koopa (Freerunning) | Fire Flower | | |
-| | | Birdo | Birdo's Egg | | |
-| | | Pink Shy Guy | Heart | | |
-| | | Birdo (Light Blue) | Birdo's Egg | | |
-| | | Hammer Bro | Hammer | | |
-| | | Boomerang Bro | Boomerang Flower | | |
-| | | Ice Bro | Ice Flower | | |
-| | | Fire Bro | Fire Flower | | |
-| | | Birdo (Yellow) | Birdo's Egg | | |
-| | | Monty Mole | Mushroom Cannon | | |
-| | | Green Shy Guy | Triple Green Shells | | |
-| | | Blue Koopa (Freerunning) | Ice Flower | | |
-| | | Birdo (Blue) | Dash Ring | | |
-| | | Purple Koopa (Freerunning) | Double Bob-ombs | | |
-| | | Light-blue Shy Guy | Ice Flower | | |
-| | | Blue Shy Guy | Dash Ring | | |
-| | | Birdo (Ornage) | Birdo's Egg | | |
-| | | White Shy Guy | Triple Mushrooms | | |
-| | | Koopa (Freerunning) | Triple Green Shells | | |
-| | | Orange Shy Guy | Double Bob-ombs | | |
-| | | Birdo (Red) | Birdo's Egg | | |
-| | | Yellow Shy Guy | Triple Bananas | | |
-| | | Birdo (Green) | Fire Flower | | | 
+| ID | Internal Name | Display Name | Special Skill | Weight | Original Tour / Location | Notes
+|---------------|---------------|---------------|---------------|---------------|---------------|---------------|
+| 5 | Mario | [Mario](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/fe16f76a0266de8a280e056e4ac06a5717a7d8ce/Characters/Mario) | Medium | Fire Flower | New York Tour | | 
+| | | Peach | Heart | | | |
+| | | Yoshi | Yoshi's Egg | | | |
+| | | Daisy | Heart | | | |
+| | | Toad | Triple Mushrooms | | | |
+| | | Toadette | Triple Mushrooms | | | |
+| | | Rosalina | Dash Ring | | | |
+| | | Luigi | Fire Flower | | | |
+| | | Toad (Pit Crew) | Boomerang Flower | | | |
+| | | Red Yoshi | Yoshi's Egg | | | |
+| | | Blue Yoshi | Dash Ring | | | |
+| | | Pink Yoshi | Heart | | | |
+| | | Yellow Toad (Pit Crew) | Giant Banana | | | |
+| | | Light-blue Toad (Pit Crew) | Ice Flower | | | |
+| | | Red Toad (Pit Crew) | Fire Flower | | | |
+| | | Orange Yoshi | Yoshi's Egg | | | |
+| | | Green Toad (Pit Crew) | Triple Green Shells | | | |
+| | | Pink Toad (Pit Crew) | Heart | | | |
+| | | Light-blue Yoshi | Yoshi's Egg | | | |
+| | | Yellow Yoshi | Yoshi's Egg | | | |
+| | | Purple Toad | Giga Bob-omb | | | |
+| | | Bowser | Bowser's Shell | | | |
+| | | Donkey Kong | Giant Banana | | | |
+| | | Diddy Kong | Banana Barrels | | | |
+| | | Lakitu | Triple Green Shells | | | |
+| | | Bowser Jr. | Bowser's Shell | | | |
+| | | Wario | Double Bob-ombs | | | |
+| | | Waluigi | Double Bob-ombs | | | |
+| | | King Boo | Lucky Seven | | | |
+| | | Black Shy Guy | Bomb-omb Cannon | | | |
+| | | Red Koopa (Freerunning) | Fire Flower | | | |
+| | | Birdo | Birdo's Egg | | | |
+| | | Pink Shy Guy | Heart | | | |
+| | | Birdo (Light Blue) | Birdo's Egg | | | |
+| | | Hammer Bro | Hammer | | | |
+| | | Boomerang Bro | Boomerang Flower | | | |
+| | | Ice Bro | Ice Flower | | | |
+| | | Fire Bro | Fire Flower | | | |
+| | | Birdo (Yellow) | Birdo's Egg | | | |
+| | | Monty Mole | Mushroom Cannon | | | |
+| | | Green Shy Guy | Triple Green Shells | | | |
+| | | Blue Koopa (Freerunning) | Ice Flower | | | |
+| | | Birdo (Blue) | Dash Ring | | | |
+| | | Purple Koopa (Freerunning) | Double Bob-ombs | | | |
+| | | Light-blue Shy Guy | Ice Flower | | | |
+| | | Blue Shy Guy | Dash Ring | | | |
+| | | Birdo (Ornage) | Birdo's Egg | | | |
+| | | White Shy Guy | Triple Mushrooms | | | |
+| | | Koopa (Freerunning) | Triple Green Shells | | | |
+| | | Orange Shy Guy | Double Bob-ombs | | | |
+| | | Birdo (Red) | Birdo's Egg | | | |
+| | | Yellow Shy Guy | Triple Bananas | | | |
+| | | Birdo (Green) | Fire Flower | | | |
 
 # Skill Powers Boosts
 ## Normal
