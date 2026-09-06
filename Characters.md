@@ -1,6 +1,6 @@
 # Drivers
-## Silver
-| ID | Internal Name | Display Name | Special Skill | Primary Tour / Location | Notes
+## Normal
+| ID | Internal Name | Display Name | Special Skill | Original Tour / Location | Notes
 |---------------|---------------|---------------|---------------|---------------|---------------|
 | | | Baby Mario | Boomerang Flower | | |
 | | | Baby Peach | Bubble | | |
@@ -18,10 +18,10 @@
 | | | Roy | Double Bomb-ombs | | |
 | | | Wendy | Heart | | |
 
-## Gold
-| ID | Internal Name | Display Name | Special Skill | Primary Tour / Location | Notes
+## Super
+| ID | Internal Name | Display Name | Special Skill | Original Tour / Location | Notes
 |---------------|---------------|---------------|---------------|---------------|---------------|
-| | | Mario | Fire Flower | | | 
+| | | Mario | Fire Flower | New York Tour | | 
 | | | Peach | Heart | | |
 | | | Yoshi | Yoshi's Egg | | |
 | | | Daisy | Heart | | | 
@@ -76,7 +76,7 @@
 | | | Birdo (Green) | Fire Flower | | | 
 
 # Skill Powers Boosts
-## Silver
+## Normal
 | Level | Description (In Game) |
 |---------------|---------------|
 | 1 | +0% chance of starting a Frenzy |
@@ -88,7 +88,7 @@
 | 7 | +6% chance of starting a Frenzy & x6 bonus-points boost & +1 favorite course & Special Skill Upgrade |
 | 8 | +8% chance of starting a Frenzy & x7 bonus-points boost & +1 favorite course & Special Skill Upgrade |
 
-## Gold
+## Super
 | Level | Description (In Game) |
 |---------------|---------------|
 | 1 | +1% chance of starting a Frenzy |
@@ -100,7 +100,7 @@
 | 7 | +8% chance of starting a Frenzy & x6 bonus-points boost & +2 favorite courses & Special Skill Upgrade |
 | 8 | +10% chance of starting a Frenzy & x7 bonus-points boost & +2 favorite courses & Special Skill Upgrade |
 
-## Rainbow
+## High-End
 | Level | Description (In Game) |
 |---------------|---------------|
 | 1 | +2% chance of starting a Frenzy |
