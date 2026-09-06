@@ -1,4 +1,8 @@
 # Drivers
+
+Please note that data on the Display Name, Special Skill, Weight Class, and Original Tour were pulled from the Super Mario Wiki.
+[Please see the Sources page for more info.](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/741522f6ccf2f4073a32b29f041b7697257470fd/Characters/2-SOURCES)
+
 ## Normal
 | ID | Internal Name | Display Name | Special Skill | Original Tour / Location | Notes
 |---------------|---------------|---------------|---------------|---------------|---------------|
