@@ -1,7 +1,8 @@
 # Drivers
 
-Please note that data on the Display Name, Special Skill, Weight Class, and Original Tour were pulled from the Super Mario Wiki.
-[Please see the Sources page for more info.](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/741522f6ccf2f4073a32b29f041b7697257470fd/Characters/2-SOURCES)
+- Please note that data on the Display Name, Special Skill, Weight Class, and Original Tour were pulled from the Super Mario Wiki.
+- Data on the internal ID's of Drivers and internal names were pulled from a public data repository.
+- [Please see the Sources page for more info.](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/741522f6ccf2f4073a32b29f041b7697257470fd/Characters/2-SOURCES)
 
 ## Normal
 | ID | Internal Name | Display Name | Special Skill | Original Tour / Location | Notes
@@ -25,7 +26,7 @@ Please note that data on the Display Name, Special Skill, Weight Class, and Orig
 ## Super
 | ID | Internal Name | Display Name | Special Skill | Original Tour / Location | Notes
 |---------------|---------------|---------------|---------------|---------------|---------------|
-| | | [Mario](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/fe16f76a0266de8a280e056e4ac06a5717a7d8ce/Characters/Mario) | Fire Flower | New York Tour | | 
+| 5 | Mario | [Mario](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/fe16f76a0266de8a280e056e4ac06a5717a7d8ce/Characters/Mario) | Fire Flower | New York Tour | | 
 | | | Peach | Heart | | |
 | | | Yoshi | Yoshi's Egg | | |
 | | | Daisy | Heart | | | 
