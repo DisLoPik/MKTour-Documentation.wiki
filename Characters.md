@@ -179,7 +179,7 @@
 | | | Gold Mario | Fire Flower | | | |
 | | | Mario (Mechanic) | Triple Bananas | | | |
 | | | Luigi (Mechanic) | Hammer | | | |
-| | | Dry Bowser | Bowser's Shell | | | |
+| 12 | HoneKoopa | [Dry Bowser](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/afca07ece33ea8dc393347dd8bd51b79e253f69a/Characters/Dry%20Bowser)| Bowser's Shell | Heavy | New York Tour | |
 | | | King Boo (Luigi's Mansion) | Bob-omb Cannon | | | |
 | | | Shy Guy (Pastry Chef) | Mushroom Cannon | | | |
 | | | Waluigi (Bus Driver) | Triple Mushrooms | | | |
