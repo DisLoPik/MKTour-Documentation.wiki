@@ -193,6 +193,8 @@
 | | | Nabbit | Lucky Seven | | | |
 | | | Bowser Jr. (Pirate) | Bob-omb Cannon | | | |
 | | | King Bob-omb | Giga Bob-omb | | | |
+| | | Donkey Kong Jr. (SNES) | Triple Bananas | | | |
+| 84 | Bull | [Chargin' Chuck](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/main/Characters/Chargin'%20Chuck) | Triple Sevens | Heavy | Los Angeles Tour | |
 
 # Skill Powers Boosts
 ## Normal
