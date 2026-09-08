@@ -100,7 +100,7 @@
 | | | Toad (Party Time) | Mushroom Cannon | | | |
 | | | Peach (Wintertime) | Dash Ring | | | |
 | | | Penguin Luigi | Ice Flower | | | |
-| | | Ice Mario | Ice Flower | | | |
+| 161 | MarioIce | [Ice Mario](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/main/Characters/Ice%20Mario) | Ice Flower | Medium | Ice Tour | |
 | | | Baby Peach (Cherub) | Heart | | | |
 | | | Rosalina (Aurora) | Ice Flower | | | |
 | | | Mario (Classic) | Triple Mushrooms | | | |
