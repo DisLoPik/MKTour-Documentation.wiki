@@ -26,7 +26,7 @@
 ## Super
 | ID | Internal Name | Display Name | Special Skill | Weight | Original Tour / Location | Notes
 |---------------|---------------|---------------|---------------|---------------|---------------|---------------|
-| 5 | Mario | [Mario](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/fe16f76a0266de8a280e056e4ac06a5717a7d8ce/Characters/Mario) | Fire Flower | Medium | New York Tour | | 
+| 5 | Mario | [Mario](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/main/Characters/Mario) | Fire Flower | Medium | New York Tour | | 
 | | | Peach | Heart | | | |
 | | | Yoshi | Yoshi's Egg | | | |
 | | | Daisy | Heart | | | |
