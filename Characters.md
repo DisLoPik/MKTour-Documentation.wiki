@@ -167,7 +167,7 @@
 | | | White Tanooki Mario | Giant Banana | | | |
 | | | Luigi (Knight) | Boomerang Flower | | | |
 | | | Mario (King) | Coin Box | | | |
-| | | Luigi (Chef) | Triple Bananas | | | |
+| 146 | [LuigiCook](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/main/Characters/Luigi%20Chef) | Luigi (Chef) | Triple Bananas | Medium | Battle Tour | |
 | | | Kitsune Luigi | Super Leaf | | | |
 | | | Toad (Astronaut) | Boomerang Flower | | | |
 | | | Toadette (Astronaut) | Dash Ring | | | |
