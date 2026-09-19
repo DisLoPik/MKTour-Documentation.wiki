@@ -99,7 +99,7 @@
 | | | Mario (Happi) | Bob-omb Cannon | | | |
 | | | Toad (Party Time) | Mushroom Cannon | | | |
 | | | Peach (Wintertime) | Dash Ring | | | |
-| | | Penguin Luigi | Ice Flower | | | |
+| 122 | LuigiPenguin | [Penguin Luigi](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/main/Characters/Penguin%20Luigi) | Ice Flower | Medium | Ice Tour | |
 | 161 | MarioIce | [Ice Mario](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/main/Characters/Ice%20Mario) | Ice Flower | Medium | Ice Tour | |
 | | | Baby Peach (Cherub) | Heart | | | |
 | | | Rosalina (Aurora) | Ice Flower | | | |
