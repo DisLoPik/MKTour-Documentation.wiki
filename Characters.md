@@ -194,7 +194,30 @@
 | | | Bowser Jr. (Pirate) | Bob-omb Cannon | | | |
 | | | King Bob-omb | Giga Bob-omb | | | |
 | | | Donkey Kong Jr. (SNES) | Triple Bananas | | | |
+| | | Shy Guy (Gold) | Giga Bob-omb | | | |
+| | | King Boo (Gold) | Coin Box | | | |
+| | | Bowser (Santa) | Coin Box | | | |
+| | | Lakitu (Party Time) | Lucky Seven | | | |
+| | | Birdo (Black) | Bob-omb Cannon | | | |
+| | | Shy Guy (Ninja) | Boomerang Flower | | | |
+| | | King Bob-omb (Gold) | Coin Box | | | |
+| | | Kamek | Coin Box | | | |
+| | | Waluigi (Vampire) | | | |
+| | | Meowser | Coin Box | | | |
 | 84 | Bull | [Chargin' Chuck](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/main/Characters/Chargin'%20Chuck) | Triple Sevens | Heavy | Los Angeles Tour | |
+| | | Pink Shy Guy (Ninja) | Giant Banana | | | |
+| | | Birdo (White) | Triple Mushrooms | | | |
+| | | Dr. Bowser | Capsule | | | |
+| | | Petey Piranha | Boomerang Flower | | | |
+| | | Chargin' Chuck (Gold) | Coin Box | | | |
+| | | Petey Piranha (Gold) | Coin Box | | | |
+| | | Larry (Wintertime) | Coin Box | | | |
+| | | Light-blue Shy Guy (Explorer) | Lucky Seven | | | |
+| | | Yellow Shy Guy (Explorer) | Hammer | | | |
+| | | Donkey Kong (Gladiator) | Boomerang Flower | | | |
+| | | Wiggler | Giant Banana | | | |
+| | | Wiggles (Gold) | Coin Box | | | |
+
 
 # Skill Powers Boosts
 ## Normal
