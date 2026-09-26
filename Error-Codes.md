@@ -13,6 +13,7 @@
 | 805-1728 | A communication error occurred. | [Phone does not have the time correctly set.](https://faq.mariokarttour.com/hc/de/articles/5731443208857--Android-Support-Code-806-1419-oder-806-1728-wird-angezeigt) | 
 | 805-1597 | An error has occurred | Unable to contact Nintendo's Servers upon launching the Mii creator | 
 | 805-2628 | A communication error occurred. | [Unable to contact Nintendo's Servers.](https://faq.mariokarttour.com/hc/en-us/articles/4502916878233--iOS-Support-Code-819-0201-or-805-2628-is-displayed?utm_source=chatgpt.com)
+| 805-2718 | A communication error occurred. | Unable to contact Nintendo's Servers upon changing your nickname |
 | 805-3619 | A communication error occurred. | Unable to contact Nintendo's Servers upon launch. |
 | 806-1419 | A communication error occurred. | [Phone does not have the time correctly set.](https://faq.mariokarttour.com/hc/de/articles/5731443208857--Android-Support-Code-806-1419-oder-806-1728-wird-angezeigt) |
 | 806-1728 | A communication error occurred. | [Phone does not have the time correctly set.](https://faq.mariokarttour.com/hc/de/articles/5731443208857--Android-Support-Code-806-1419-oder-806-1728-wird-angezeigt) | 
