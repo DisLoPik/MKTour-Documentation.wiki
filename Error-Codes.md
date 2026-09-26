@@ -1,4 +1,4 @@
-# Version 4.0
+# All Versions
 | Error Code | Description (In Game) | Notes
 |---------------|---------------|---------------|
 | 805-0214 | An error has occurred. | [Error when linking Nintendo account.](https://youtu.be/_6XUTqPrMS0?si=22cwFo1XZED5uCdY)
